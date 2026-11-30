@@ -1,0 +1,8 @@
+{
+  "name": "Remix Lumen Chat",
+  "description": "A sleek, mobile-friendly dark-mode AI assistant with real-time streaming responses, markdown formatting, and saved conversation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
